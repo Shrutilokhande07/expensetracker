@@ -1,0 +1,30 @@
+* { box-sizing: border-box; }
+html { min-height: 100%; background: #0f172a url("bg.svg") center / cover fixed; }
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    max-width: 950px; margin: 40px auto; padding: 30px;
+    background: rgba(255, 255, 255, 0.92);
+    backdrop-filter: blur(8px);
+    border-radius: 18px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+}
+h1 { margin-top: 0; text-align: center; color: #0f766e; }
+form, .filters { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 20px; }
+input, select { flex: 1 1 140px; padding: 10px; border: 1px solid #cbd5e1; border-radius: 8px; }
+input:focus, select:focus { outline: 2px solid #14b8a6; }
+button { padding: 10px 16px; border: none; border-radius: 8px; background: #0d9488; color: white; cursor: pointer; transition: 0.2s; }
+button:hover { transform: translateY(-2px); filter: brightness(1.1); }
+button[type=reset] { background: #64748b; }
+table { width: 100%; border-collapse: collapse; background: white; }
+th { background: #134e4a; color: white; }
+th, td { padding: 12px; text-align: left; border-bottom: 1px solid #e2e8f0; }
+tbody tr:hover { background: #f0fdfa; }
+td:last-child { white-space: nowrap; }
+td:last-child button { padding: 6px 12px; }
+td:last-child button:last-child { background: #e11d48; }
+h3 { text-align: right; color: #0f766e; font-size: 1.4rem; }
+
+@media (max-width: 700px) {
+    body { margin: 10px; padding: 15px; }
+    table { display: block; overflow-x: auto; }
+}
