@@ -40,7 +40,7 @@ Eclipse IDE (or any Java IDE)
 Setup
 1. Clone the repository:
 bash
-git clone https://github.com/YOUR_USERNAME/expensetracker.git
+git clone https://github.com/Shrutilokhande07/expensetracker.git
 2. Create the database:
 sql
 CREATE DATABASE expense_db;
